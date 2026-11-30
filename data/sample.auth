@@ -1,0 +1,2 @@
+Nov 20 09:58:01 labserver sshd[991]: Accepted password for student from 192.168.1.10 port 51000 ssh2
+Nov 20 09:58:40 labserver CRON[992]: pam_unix(cron:session): session opened for user root

@@ -1,0 +1,4 @@
+Nov 28 09:00:01 kali sshd[900]: Accepted password for kali from 192.168.1.10 port 50001 ssh2
+Nov 28 09:05:12 kali sshd[901]: Accepted publickey for kali from 192.168.1.11 port 50002 ssh2
+Nov 28 09:10:44 kali CRON[902]: pam_unix(cron:session): session opened for user root
+Nov 28 09:11:00 kali sudo[903]: kali : TTY=pts/0 ; COMMAND=/usr/bin/apt update

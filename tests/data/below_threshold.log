@@ -1,0 +1,4 @@
+Nov 28 10:00:01 kali sshd[21]: Failed password for root from 10.0.0.20 port 4100 ssh2
+Nov 28 10:00:02 kali sshd[22]: Failed password for root from 10.0.0.20 port 4200 ssh2
+Nov 28 10:00:03 kali sshd[23]: Failed password for root from 10.0.0.20 port 4300 ssh2
+Nov 28 10:00:04 kali sshd[24]: Failed password for root from 10.0.0.20 port 4400 ssh2
